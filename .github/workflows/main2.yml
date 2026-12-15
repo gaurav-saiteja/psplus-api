@@ -1,4 +1,4 @@
-name: after_listed 20 allu1 doom
+name: after_listed
 on:
   workflow_dispatch:
 permissions:
