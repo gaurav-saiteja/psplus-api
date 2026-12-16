@@ -37,7 +37,7 @@ jobs:
           TARGET_ATTRIBUTE: ''
           TARGET_DIMENSION: ''
           TARGET_LANGUAGE: ''
-          TARGET_SESSIONS: '259309'
+          TARGET_SESSIONS: ''
           TARGET_TIME_START: ''
           TARGET_TIME_END: ''
           # Performance Parameters
