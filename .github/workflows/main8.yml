@@ -1,4 +1,4 @@
-name: after_listed 16 prs6 doom
+name: after_listed 18 prs6 doom
 on:
   workflow_dispatch:
 permissions:
